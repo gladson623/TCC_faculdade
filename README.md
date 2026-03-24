@@ -1,2 +1,2 @@
 # TCC_faculdade
-projeto de conclusão de curso (TCC)
+projeto de conclusão de curso (TCC) unialfa Umuarama
